@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TailorCV Studio</string>
+    <string name="title_activity_main">TailorCV Studio</string>
+    <string name="package_name">com.sunil.tailorcv</string>
+    <string name="custom_url_scheme">com.sunil.tailorcv</string>
+</resources>
